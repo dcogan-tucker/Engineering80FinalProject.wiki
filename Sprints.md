@@ -43,3 +43,13 @@ Before commencing ending this sprint and commencing with the real bulk of the pr
 ![ERD Diagram of Database Schema](https://i.imgur.com/tSS1j7m.png)
 
 Interfaces for services were also created so that development could ensue without relying on certain being implemented, thus reducing bottlenecks. In regards to the view, Mock ups were designed for the login, home page, and feedback form in different variations, these presented to the client to make sure they were happy and make tweaks before creating into html.
+
+## Sprint 1
+
+### Planning
+
+To kick off sprint one we began by allocating the primary tasks that would build the base for the future of the project. This entailed getting the login completely working, as well as implementing the creation and removal of certain users from the system.
+
+### Development
+
+
