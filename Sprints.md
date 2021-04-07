@@ -52,4 +52,20 @@ To kick off sprint one we began by allocating the primary tasks that would build
 
 ### Development
 
+We began by allocating tasks purely based on who wanted to do what. Some began with the login page, others with basic account CRUD operations such as trainers being able to add new trainees and finally some working on the view and controller, in order to keep things simultaneous between all layers of MVC.
 
+We had also decided that it would be best to add javadocs to our code so that if any other groups were to pick up our code later down the line they could understand what our intentions were. In this instance we made sure to create javadocs for variable names within the entities because this allowed for there would be no need for interpretation of what those variables may do.
+
+Additionally we decided it would be well suited to begin work on the main functionality of the project in order to produce an MVP as quick as possible. So work began on creating the 1 to 1 feedback sheet, making sure the user could edit what they had written. We encountered some problems within this section as the mockup produced in Sprint 0 proved very difficult to replicate. However, despite this we still managed to apply all our knowledge collectively and calculate a method of doing so.
+
+The feedback sheet was clearly a difficult area and require much of our attention in these early stages as our model map attributes didn't seem to be getting passed to the controller. After a while of deliberating, we managed to find a work around that proved to hold strong for the application at hand, therefore we stuck to this and moved on to elsewhere within the project.
+
+### Review
+
+We found that within this sprint, we had a few issues that paused the entire operation. We knew from previous projects that there are two ways of dealing with such an issue. The first is to ignore it and move on as time spent too long on a specific problem is wasted time where efforts can be put elsewhere. We however dealt with it differently, as a lot of people were stuck in limbo waiting for these issues to work, as there were dependencies, we decided it would be best to put our collaborative mind to work. This allowed us to solve the problem quicker and more effectively. We did however feel that the github repository was all over the place, with some pull requests sitting waiting to be approved for sometimes hours.
+
+### Retrospective
+
+In the future sprint we will definitely focus on ensuring that pull requests are paid attention to such that dev can be up to date. We also would like to make sure that the allocations of tasks is more direct, as a couple of times a few people would be sitting waiting for something to do. Due to the vast number of dependencies we would like to utilised paired programming more so we can really power through some of the meatier user stories.
+
+## Sprint 2
