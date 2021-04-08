@@ -69,3 +69,89 @@ We found that within this sprint, we had a few issues that paused the entire ope
 In the future sprint we will definitely focus on ensuring that pull requests are paid attention to such that dev can be up to date. We also would like to make sure that the allocations of tasks is more direct, as a couple of times a few people would be sitting waiting for something to do. Due to the vast number of dependencies we would like to utilised paired programming more so we can really power through some of the meatier user stories.
 
 ## Sprint 2
+
+### Planning
+For this sprint, we were allocated the remaining tasks from the backlog:
+
+  * As a trainer I want trainees to be able to edit only the current week's form so they don't edit the previous weeks.
+  * As a trainee I want to see if my form for the week is late, so that I can still fill it in before my meeting.
+  * As trainer I need to be able to lock previous weeks so that trainees can't change that information.
+  * As a trainee I want my form to be visible to only my current trainer so I maintain my privacy.
+  * As a trainee I would like to submit my feedback so that the trainer can notice that I have completed the feedback for this week.
+  * As a trainer I want the current week's form to be locked after submission and review each week so that trainees can't edit completed forms.
+  * As a trainee I would like to save my feedback sheet progress so that I am able to come back to it at a later date.
+  * As a trainee I want the information about each week abstracted from view so I only see what I need or request.
+  * As a trainee I would like to be able to view my stream name, trainer name and my name so I know that I have the correct details.
+  * As a trainer I would like to keep data from any past trainees so that I can go back and look at data from previous individuals.
+  * As an admin I want to be able to see a list of all the trainers on the system so that I can track who are the current trainers.
+  * As a trainee I want to be able to see if my form has not been started so that I can begin filling it in.
+  * As a trainee I want to be able to see if my form has been submitted so that I know that it is ready for my meeting.
+  * As a trainee I want to be able to see if my form is in progress so that I know I need to complete it.
+  * As a trainee and trainer I want forms to be considered late if not submitted before deadline so that trainees and trainers can be prompted.
+  * As a trainee, I want to set my own password when logging in for the first time so that it is different to what system provides and only I know it.
+
+### Development
+We assigned and did the following tasks:
+
+* Aaron Banjoko
+  * Added tests for AdminService
+  * Added ability for an Admin to edit, add and delete a trainer.
+* Bradley Williams
+  * SCRUM master
+  * Fixing issue with styling bug on trainer page.
+  * Fixing issue with trainer access with trainee feedback.
+  * Changed styling of trainee home page.
+  * Changed styling of profile page.
+  * Fixed group dropdown in admin trainer creation.
+* Dominic Cogan-Tucker
+  * Fixed bug in calculating average grade for a trainee via the mainController.
+  * Added method to check if password change is required.
+  * Added check and redirect if password is requred to change.
+  * Added redirect on successful password change.
+  * Added check in model to see if Unlock button needs to be disabled
+  * Added Unlock button disabled feature.
+  * Added feature to now allow trainers to not be assigned to a group
+  * Fixed issue with deadline date and added message to the model
+* Joel Fright
+  * Added restriction to trainers to not be able to edit trainee textboxes.
+  * Adding feature for trainee to save their feedback before submitting
+  * Rearranged certain methods
+  * Fully implemented Feedback functionality
+  * Fixed issue with streamService declaration being erroneously assigned
+  * Fixed issue with row click within the trainer home page
+  * Added feature for trainers to add comments to a feedback sheet.
+  * Complete redesign of the Competencies page to better suit a mobile interface.
+  * Abstracted JavaScript code into separate files.
+  * Added name and week number to feedback.
+* Kurtis Hanson
+  * Moved unlock week button next to other buttons.
+  * Added a ManageGroupController.
+  * Added a Manage Group view page.
+  * Clean up Trainer home and moved it to manage group.
+  * Change redirects manage group page.
+  * Moved objects in model from IndexController to ManageGroupController.
+* Malik Shams
+  * Documentation
+  * Restored previously required code removed by accident
+  * Added feature for feedback overdue status to be updated with someone logs in
+  * Added a feature to visually show the status of the feedback sheet with colours in the trainer page.
+  * Fixed issue with admin page crashing.
+* Wahdel Mills Woodhouse
+  * Added test for AdminController
+  * Added test for ErrorController
+  * Added test for FeedbackController
+  * Added test for GroupController
+  * Added test for IndexController
+  * Added test for LoginController
+  * Added test for MainController
+  * Added test for TrainerController
+  * Added test for checking correct page is loaded for /login mapping
+  * Added Feature for trainers to unlock a week for submitting feedback sheets for trainees.
+  * Fixed issue where current week wasn't directing to correct page.
+  * Fixed issue where status block wasn't working.
+
+### Review
+Overall the work rate of the sprint was very good, and we all worked efficiently and effectively as a team. There were few merge conflicts, and when they did occur they were dealt with swiftly. We also found we completed non-essential user stories without realising it and so this speed up development. A lot of testing was also done in this sprint to ensure that features work as intended. Styling consistency was also a priority for this sprint.
+
+### Retrospective
+Given the time constraints as well as other events out of our control, we did very well in this sprint. Future improvements that could have been done were utilising more tests, with perhaps the creator of a feature writing their own tests.
